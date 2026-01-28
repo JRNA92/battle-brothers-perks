@@ -1,0 +1,12 @@
+{
+  "icon": "steel-brow.png",
+  "name_en": "Steel Brow",
+  "name_pt": "Testa de Aço",
+  "description": "Protege contra golpes devastadores na cabeça.",
+  "active": null,
+  "passive": [
+    "Golpes na cabeça não causam mais dano adicional."
+  ],
+  "group": "Defesa",
+  "trees": ["Defense", "Heavy Armor"]
+}

@@ -1,0 +1,15 @@
+{
+  "icon": "rally-the-troops.png",
+  "name_en": "Rally the Troops",
+  "name_pt": "Reunir as Tropas",
+  "description": "Inspira aliados e restaura sua moral.",
+  "active": {
+    "cost_ap": 5,
+    "cost_fatigue": 20,
+    "range": 4,
+    "effect": "Remove efeitos de pânico e aumenta a moral dos aliados próximos."
+  },
+  "passive": null,
+  "group": "Comando",
+  "trees": ["Leadership", "Support"]
+}

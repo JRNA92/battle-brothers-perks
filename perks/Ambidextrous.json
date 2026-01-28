@@ -1,0 +1,14 @@
+{
+  "icon": "ambidextrous.png",
+  "name_en": "Ambidextrous",
+  "name_pt": "Ambidestro",
+  "description": "Desbloqueie a habilidade de dar um soco com sua mão secundária!",
+  "active": null,
+  "passive": [
+    "Quando sua mão secundária estiver livre, você pode usar combate desarmado e atacar com a habilidade em cada ataque.",
+    "Se estiver usando um Broquel, Escudo do Sul ou Adaga de Aparar, você atacará com Golpe de Broquel, Empurrão ou Estocada, respectivamente.",
+    "Além disso, ganhe +5 em Habilidade de Combate Corpo a Corpo e +10 em Defesa Corpo a Corpo se ambas as mãos estiverem livres."
+  ],
+  "group": "Unarmed",
+  "trees": ["Unarmed"]
+}

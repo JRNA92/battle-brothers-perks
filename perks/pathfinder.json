@@ -1,0 +1,14 @@
+{
+  "icon": "pathfinder.png",
+  "name_en": "Pathfinder",
+  "name_pt": "Desbravador",
+  "description": "Aprenda a se mover em terrenos difíceis.",
+  "active": null,
+  "passive": [
+    "O custo de Pontos de Ação para movimento em todos os tipos de terreno é reduzido em -1 (mínimo de 2).",
+    "O custo de fadiga ao se mover é reduzido em 50%.",
+    "Mudar de nível de altura não tem mais custo adicional de Pontos de Ação."
+  ],
+  "group": "Ranger",
+  "trees": ["Agile", "Ranger"]
+}

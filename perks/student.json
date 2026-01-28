@@ -1,0 +1,14 @@
+{
+  "icon": "student.png",
+  "name_en": "Student",
+  "name_pt": "Estudante",
+  "description": "Tudo pode ser aprendido se você se dedicar.",
+  "active": null,
+  "passive": [
+    "Ganha +20% de experiência em batalha.",
+    "No nível 12, ganha um ponto adicional de perk.",
+    "O bônus de experiência permanece até o nível 99."
+  ],
+  "group": "Inteligente",
+  "trees": ["Intelligent", "Support"]
+}

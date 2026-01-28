@@ -1,0 +1,13 @@
+{
+  "icon": "bags-and-belts.png",
+  "name_en": "Bags and Belts",
+  "name_pt": "Bolsos Extras",
+  "description": "Bolsos extras.",
+  "active": null,
+  "passive": [
+    "Desbloqueia dois espaços extras de bolsa, permitindo carregar todos os seus itens favoritos.",
+    "Itens que não são de duas mãos, quando colocados nas bolsas, não causam mais penalidade à Fadiga Máxima."
+  ],
+  "group": "Organizado",
+  "trees": ["Organizado"]
+}

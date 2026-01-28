@@ -1,0 +1,12 @@
+{
+  "icon": "colossus.png",
+  "name_en": "Colossus",
+  "name_pt": "Colosso",
+  "description": "Aumenta significativamente a resistência física do personagem.",
+  "active": null,
+  "passive": [
+    "Aumenta os pontos de vida máximos em 25%."
+  ],
+  "group": "Vigor",
+  "trees": ["Vigor", "Defense"]
+}

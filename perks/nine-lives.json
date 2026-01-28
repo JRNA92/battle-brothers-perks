@@ -1,0 +1,13 @@
+{
+  "icon": "nine-lives.png",
+  "name_en": "Nine Lives",
+  "name_pt": "Nove Vidas",
+  "description": "A sorte sorri para aqueles que se recusam a morrer.",
+  "active": null,
+  "passive": [
+    "Ao sofrer um golpe fatal, o personagem sobrevive com 11–15 pontos de vida.",
+    "O efeito só pode ocorrer uma vez por batalha."
+  ],
+  "group": "Sobrevivência",
+  "trees": ["Survival", "Agile"]
+}

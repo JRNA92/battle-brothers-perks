@@ -1,0 +1,24 @@
+{
+  "icon": "Adaptive.png",
+  "name_en": "Adaptive",
+  "name_pt": "Adaptativo",
+  "description": "Quem disse que não se pode ensinar truques novos a um cachorro velho?",
+  "active": [
+    "Ativar este Perk concederá aleatoriamente um dos seguintes Grupos de Perks: Mártir, Vicioso, Rápido, Grande, Robusto, Em Forma ou Treinado."
+  ],
+  "passive": [
+    "Adiciona um novo Grupo de Perks à Árvore de Perks deste personagem com base no que está atualmente equipado em suas mãos, o que é verificado na seguinte ordem…",
+    "Itens na mão principal: sempre verificados primeiro, dando prioridade aos Grupos de Perks de Especialista antes dos Grupos de Perks de Armas.",
+    "Armas híbridas: o personagem receberá o Grupo de Perks que ainda não possui, ou receberá um aleatório entre os Tipos de Armas aplicáveis caso não tenha nenhum deles.",
+    "Itens na mão secundária: igual ao acima.",
+    "Desarmado: se nenhum item estiver equipado, eles ganharão o Grupo de Perks Desarmado caso ainda não o tenham.",
+    "Armadura:",
+    "• Se o peso da armadura estiver entre 0 e 15, receberão o Grupo de Perks de Armadura Leve.",
+    "• Se o peso estiver entre 16 e 35, receberão o Grupo de Perks de Armadura Média.",
+    "• Se o peso for acima de 35, receberão o Grupo de Perks de Armadura Pesada.",
+    "Se o personagem já tiver todos os Grupos de Perks de seus itens equipados, receberá um Grupo de Perks de Traço aleatório que ainda não possua.",
+    "Quando este personagem alcançar o nível 15, o ponto de perk gasto será reembolsado."
+  ],
+  "group": "Inteligente",
+  "trees": ["Inteligente"]
+}

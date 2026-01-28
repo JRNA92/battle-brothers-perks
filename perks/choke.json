@@ -1,0 +1,17 @@
+{
+  "icon": "choke.png",
+  "name_en": "Choke",
+  "name_pt": "Estrangular",
+  "description": "Quando um oponente está fatigado, pode ser mais fácil estrangulá-lo do que atravessar sua armadura.",
+  "active": [
+    "Desbloqueia a habilidade Estrangular (Choke) quando ambas as mãos estão livres.",
+    "Inimigos estrangulados têm sua recuperação de Fadiga reduzida em 15.",
+    "O dano causado é determinado pela diferença de Fadiga entre você e o alvo.",
+    "A chance de acerto é determinada pela Fadiga do alvo:\n– 0% se ele estiver descansado\n– 100% se ele estiver exausto",
+    "A chance de acerto é aumentada em:\n– +10% se o alvo estiver Atordoado (Dazed) ou Aparado (Parried)\n– +25% se estiver Atordoado (Stunned) ou Enredado (Netted)\n– +50% se estiver Agarrado (Grappled) ou Dormindo (Sleeping)",
+    "Custa 4 Pontos de Ação e 20 de Fadiga."
+  ],
+  "passive": [],
+  "group": "Desarmado",
+  "trees": ["Unarmed"]
+}
